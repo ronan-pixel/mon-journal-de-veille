@@ -23,4 +23,9 @@ lien 4
 - **Ce que j'ai appris** : la méthode a été publiée en 2023 , avec toReversed, toSpliced et with, la liste a été vérifiée le 10/11/2026.
 - **Pourquoi c'est utile pour un développeur web** : la méthode est utile pour faire du tris.
 - **Ce que je vais faire ou vérifier** : .
+## 30/11/2026 — Titre court du sujet
 
+- **GitHub** : [A05:2025 Injection, OWASP Top 10 2025](https://top10.owasp.org/2025/A05_2025-Injection/) — OWASP 
+- **Ce que j'ai appris** : une attaque d'injéction est une attaque qui injecte du code pour éxécuter des commandes.
+- **Pourquoi c'est utile pour un développeur web** : cela apprend qu'il faut uniquement des aplication sécuriser et sure.
+- **Ce que je vais faire ou vérifier** : faire attention à l'endroi d'ou viennent les données.
