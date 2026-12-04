@@ -29,3 +29,9 @@ lien 4
 - **Ce que j'ai appris** : une attaque d'injéction est une attaque qui injecte du code pour éxécuter des commandes.
 - **Pourquoi c'est utile pour un développeur web** : cela apprend qu'il faut uniquement des aplication sécuriser et sure.
 - **Ce que je vais faire ou vérifier** : faire attention à l'endroi d'ou viennent les données.
+## 04/12/2026 — Titre court du sujet
+
+- **CNIL** : [lignes_directrices_de_la_cnil_sur_les_cookies_et_autres_traceurs](https://www.cnil.fr/sites/cnil/files/atoms/files/lignes_directrices_de_la_cnil_sur_les_cookies_et_autres_traceurs.pdf) — CNIL 
+- **Ce que j'ai appris** : less utilisateurs doivent ètre informer clairement que leur données son tracé, des moyens pour si opposé, doit pouvoir donner un consentement clair, les trçeurs qui n'on pas besoin du consentement son: ceux sur l'acceptation des traçeurs, ceux sur la sécurité, ceux sur l'interfaçe(langue, présentation), certain traçeurs de collecte de données de performançes.
+- **Pourquoi c'est utile pour un développeur web** : il faut toujours informer les utilisateurs que leur données son colléctée et pourquoi.
+- **Ce que je vais faire ou vérifier** : informer les utilisateurs de manière claire.
