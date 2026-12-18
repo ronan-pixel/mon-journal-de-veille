@@ -43,3 +43,13 @@ lien 4
 - **Ce que j'ai appris** : "mixed content" est un type de page web sécurisé qui utilise des resources téléchargé avec des protocoles non sécurisé, elles peuvent être vu et modifié par des attaquants, "mixed downloads" est un type de ressources téléchargé avec des sources sécurisé mais téléchargé sur une connection non sécurisé. "mixed content" est un type de page web sécurisé qui utilise des resources téléchargé avec des protocoles non sécurisé, elles peuvent être vu et modifié par des attaquants, "mixed downloads" est un type de ressources téléchargé de sources sécurisé mais téléchargé sur une connection non sécurisé.
 - **Pourquoi c'est utile pour un développeur web** : il faut éviter d'utiliser ce genre de contenus car il présente un risque, les navigateurs mitige les risques.
 - **Ce que je vais faire ou vérifier** : toujours vérifier les sources ou ont télécharge nos données, et être sur d'utiliser une connexion sécurisé.
+
+## 18/12/2026
+ When a version reaches End-Of-Life, it means that it will no longer receive updates, including security patches » ; risques : des failles qui ne seront jamais corrigées, des outils qui cessent de fonctionner ; conseil : la section Upgrade to the latest LTS Node.js (OpenJS Foundation, s. d.-b). Liste des mises à jour de sécurité : le 04/12/2026, l’annonce la plus récente (publiée le 02/12) prévoyait des mises à jour pour le mercredi 09/12/2026 : la relire le matin même, avec ses versions concernées (OpenJS Foundation, s. d.-a). node --version : la version installée en semaine 2 était la 24.21.0 ; un poste en v20 ou plus ancienne est en fin de vie : réinstaller la LTS depuis la page Download (semaine 2), chez soi, après la séance. Revérifier les trois adresses et le tableau avant la séance.
+
+## 08/01/2027 — Titre court du sujet
+
+- **Source** : [titre de la page](https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html) — OWASP
+- **Ce que j'ai appris** : les attaquants recolte des infos sur les sites qu'ils attaque et dess messages d'érreur trop précis peuvent donner des infos sur les failles de sécurité et les moyens d'attaqué le site.
+- **Pourquoi c'est utile pour un développeur web** : il faut mettre des messages d'érreurs vague pour l'utilisateur et sauvegarder les plus préçis uniquement sur un serveur sécurisé.
+- **Ce que je vais faire ou vérifier** : mettre des messages vague et sauvegarder les plus préçis sur un serveur sécuriser.
